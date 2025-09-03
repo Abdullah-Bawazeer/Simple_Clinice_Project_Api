@@ -1,0 +1,20 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+
+# Files for user settings
+*.user
+*.suo
+
+# Others
+*.log
+*.db
+*.sqlite
+*.mdf
+*.ldf
+.env
+# Ignore Visual Studio temporary files
+.vs/
+*.vsidx
+
